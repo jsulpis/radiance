@@ -22,7 +22,7 @@
     "vitepress": "1.6.4",
     "vitepress-plugin-group-icons": "1.8.2",
     "vitepress-plugin-llms": "1.15.0",
-    "vue": "3.5.45"
+    "vue": "3.5.46"
   },
   "devDependencies": {
     "@types/markdown-it-container": "4.0.1"
