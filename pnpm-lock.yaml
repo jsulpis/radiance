@@ -201,8 +201,8 @@ importers:
         specifier: 0.187.0
         version: 0.187.0
       twgl.js:
-        specifier: 7.0.0
-        version: 7.0.0
+        specifier: 7.0.5
+        version: 7.0.5
     devDependencies:
       '@types/node':
         specifier: 26.6.6
@@ -4038,8 +4038,8 @@ packages:
   tweakpane@4.0.5:
     resolution: {integrity: sha512-rxEXdSI+ArlG1RyO6FghC4ZUX8JkEfz8F3v1JuteXSV0pEtHJzyo07fcDG+NsJfN5L39kSbCYbB9cBGHyuI/tQ==}
 
-  twgl.js@7.0.0:
-    resolution: {integrity: sha512-9HHZ8emdZb2nKPU0FDIGDlkp6AD9rWFv7ThqdbmUqyBhD3WTQpLN+89w4B+YshGwD1fL6PMVpVKZqC0pikgmcA==}
+  twgl.js@7.0.5:
+    resolution: {integrity: sha512-M3y6oxcVOSvUmOg5lkiLwY90lvoB4++sdi2SFryfrGxG1qCcQINFRImE9xVg+Vc3JwSn8ZxlLcBpcyxDy9VvSQ==}
 
   type-check@0.4.0:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
@@ -8217,7 +8217,7 @@ snapshots:
 
   tweakpane@4.0.5: {}
 
-  twgl.js@7.0.0: {}
+  twgl.js@7.0.5: {}
 
   type-check@0.4.0:
     dependencies:
