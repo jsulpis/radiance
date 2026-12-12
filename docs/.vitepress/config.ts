@@ -6,7 +6,8 @@ import llmstxt from "vitepress-plugin-llms";
 import { apiSidebar, examplesSidebar } from "./sidebars";
 import pkg from "../../lib/package.json";
 
-const env = loadEnv(process.env.VERCEL_ENV || "development", process.cwd(), "");
+const vercelEnv = process.env.VERCEL_ENV || "development";
+const env = loadEnv(vercelEnv, process.cwd(), "");
 
 // https://vitepress.dev/reference/site-config
 const config = defineConfig({
@@ -160,6 +161,9 @@ const config = defineConfig({
         defer: "true",
         src: env.UMAMI_SCRIPT_URL || "",
         "data-website-id": env.UMAMI_WEBSITE_ID || "",
+        "data-performance": "true",
+        "data-errors": "true",
+        "data-release": vercelEnv === "production" ? `v${pkg.version}` : vercelEnv,
       },
     ],
   ],
